@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0fdf4;
+    color: #333;
+}
+
+/* Шапка сайту */
+.top {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #166534;
+}
+
+.top h1 {
+    margin: 0;
+    font-size: 2.5em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Основний макет */
+.layout {
+    display: flex;
+    height: calc(100vh - 125px);
+}
+
+/* Бокове меню */
+.menu {
+    width: 280px;
+    background-color: #dcfce7;
+    padding: 25px;
+    border-right: 3px solid #166534;
+    overflow-y: auto;
+}
+
+.menu h3 {
+    text-align: center;
+    color: #064e3b;
+    border-bottom: 2px solid #166534;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    margin: 18px 0;
+}
+
+.menu a {
+    color: #14532d;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #22c55e;
+    padding-left: 5px;
+}
+
+/* Основний контентний блок */
+.content {
+    flex: 1;
+    padding: 40px;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                      url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;
+    overflow-y: auto;
+}
+
+.content h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 2.2em;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.9);
+}
+
+.content p {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 25px;
+    text-align: justify;
+    text-indent: 50px;
+    margin-bottom: 25px;
+    border-left: 8px solid #22c55e;
+    line-height: 1.7;
+    border-radius: 0 10px 10px 0;
+    font-size: 1.1em;
+}
+
+/* НОВІ СТИЛІ ДЛЯ ЗОБРАЖЕНЬ МІЖ ТЕКСТОМ */
+.content-image {
+    max-width: 90%; /* Щоб не було на весь екран */
+    display: block; /* Щоб центрувати маргінами */
+    margin: 30px auto; /* Центрування + відступи зверху/знизу */
+    border-radius: 15px; /* Закруглені кути */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.7); /* Тінь для ефекту */
+    border: 3px solid rgba(255,255,255,0.3); /* Легка рамка */
+}
+
+/* Скролбар */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #166534; }
+::-webkit-scrollbar-thumb:hover { background: #14532d; }
